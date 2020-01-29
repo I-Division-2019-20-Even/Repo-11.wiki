@@ -61,7 +61,7 @@ For knowing the launching mechanism refer to the following link:
 8. Soldering Kit
 9. Electrical Tape
 10. Makecourse Coursekit
-##Components required 
+## Components required 
 
 |S.No|Components|Mechanism|Image|
 |-----|-----|-----|-----|
