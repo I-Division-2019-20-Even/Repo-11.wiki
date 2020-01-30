@@ -61,7 +61,7 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
 ## 1.5 Establish Functions..
   |Sl.No|     Functions    |
   |-----|------------------|
-  |01|disk throwing.|
+  |01|Disk throwing.|
   |02|Detecting the shape.|
   |03|Shape and size of disk.|
  |04|Holding the disk.|
@@ -72,12 +72,12 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |09|Shape and size of disk.|
  |10|Throwing multiple disks at a time.|
   |11|moving disk to disk placer|
-  |12|Detecting the goal to be hitted.|
+  |12|Detecting the goal to be hit.|
 
 ## 2.4 Establishing means-Morphological chart
 |     Functions    |Mean 1|Mean 2|Mean 3|Mean 4|
 |------------------|------|------|------|------|
-|Sense the disk|Magnetic sensor |photoelctric sensor |proximity sensor|ultrasonic sensor|
+|Sense the disk|Magnetic sensor |photoelectric sensor |proximity sensor|ultrasonic sensor|
 |Detect the size and shape of the disk|
 |Hold the disk in the disk placer|
 |Release the disk|
