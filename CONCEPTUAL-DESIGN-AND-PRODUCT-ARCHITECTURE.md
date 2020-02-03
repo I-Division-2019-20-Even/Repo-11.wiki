@@ -20,6 +20,12 @@
 
 ## 1.2 FUNCION TREE:
 ![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
+### SUBFUNCTIONS:
+1.Loading the disk in machine.
+
+2.Launching mechanism of that disk
+
+3.Indication of process completetion
 
 ## 1.3 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |     Functions    |Mean 1|Mean 2|Mean 3|Mean 4|
