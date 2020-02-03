@@ -20,7 +20,7 @@
 
 ## 1.2 FUNCION TREE:
 ![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
-### SUBFUNCTIONS:
+### SUB-FUNCTIONS:
 1.Loading the disk in machine.
 
 2.Launching mechanism of that disk
@@ -32,7 +32,7 @@
 |------------------|------|------|------|------|
 |Sense the disk|Magnetic sensor |photoelectric sensor |proximity sensor|ultrasonic sensor|
 |Detect the size and shape of the disk|
-|Hold the disk in the disk placer|
+|Speed handling of the disk|Linear motor ![img1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3BJb1MsQs-mjKdQnwJFz7P1E-g_8pQxKCug9i8MH9v6LcfYfX8w&s)|Stepper motor ![https://potentiallabs.com/cart/image/cache/catalog/Stepper_motor-800x800.jpg](https://potentiallabs.com/cart/image/cache/catalog/Stepper_motor-800x800.jpg)|Servo motor ![in](https://circuitdigest.com/sites/default/files/field/image/Servo-Motor.jpg)| Gear motor ![https://robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/1/7/17635/thumb450x450/3198436454/N20-Micro-Gear-100RPM-6V-DC-Motor-High-Torque-2.jpg](https://robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/1/7/17635/thumb450x450/3198436454/N20-Micro-Gear-100RPM-6V-DC-Motor-High-Torque-2.jpg)|
 |Release the disk|
 |Rotating the disk|
 
