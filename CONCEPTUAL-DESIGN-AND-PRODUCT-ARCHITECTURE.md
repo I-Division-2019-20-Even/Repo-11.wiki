@@ -2,7 +2,7 @@
 
 ## ESTABLISHING FUNCTIONS
 ### TABLE-list of all identified functions
-## 1.5 Establish Functions..
+## 1.1 Establish Functions..
   |Sl.No|     Functions    |
   |-----|------------------|
   |01|Disk throwing.|
@@ -18,7 +18,10 @@
   |11|moving disk to disk placer|
   |12|Detecting the goal to be hit.|
 
-## 2.4 Establishing means-Morphological chart
+## 1.2 FUNCION TREE:
+![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
+
+## 1.3 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |     Functions    |Mean 1|Mean 2|Mean 3|Mean 4|
 |------------------|------|------|------|------|
 |Sense the disk|Magnetic sensor |photoelectric sensor |proximity sensor|ultrasonic sensor|
