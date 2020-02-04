@@ -37,6 +37,8 @@
 |Loading Mechanism|![img](https://i.ytimg.com/vi/mT6kfTNmzEI/maxresdefault.jpg)| Sling shot ![sa](https://live.staticflickr.com/3676/18808401540_46587435c6_b.jpg)|![download (1)](https://user-images.githubusercontent.com/60041763/73648157-ee025d00-46a2-11ea-9002-dfbc2171fbc6.jpg)|
 |Adjustment|Gear crank  ![r](https://www.simscale.com/api/v1/projects/vsriv90/rod_crank_gear_mechanism-_master_1/f1c3c6e6-bea3-4065-a40c-ec99a38bb89b/screenshot/post-processor-screenshot.png) |Pin hole|locking hinge ![tr](https://ae01.alicdn.com/kf/HTB1K8MsQVXXXXakXVXXq6xXFXXXh/Furniture-hardware-folding-hinge-90-degree-locking-and-180-degree-locking-mechanism-for-table.jpg)|Sliding feet| 
 |power|Pneumatic ![io](https://library.automationdirect.com/wp-content/uploads/bfi_thumb/Pneumatic-FRL-and-manifold-o311r07ou4104uv5xblaz2p0n0z5fth283w3dg0ens.jpg)|Spring ![we](https://p.globalsources.com/IMAGES/PDT/B1006764109/Extension-Spring.jpg)|Electrical motor ![as](https://d2804cwrfcn5gd.cloudfront.net/image/image/data/products/galt/motors/tefc3-700x700.jpg)|Hydraulic ![dds](http://www.engineersjournal.ie/wp-content/uploads/2018/04/hydraulic-ram.png)|
+## DESIGNS
+
 
 
 
