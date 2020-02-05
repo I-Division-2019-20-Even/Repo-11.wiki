@@ -25,3 +25,37 @@
 |- Score	    |      -	|          -21     	|               |       -31         |     -13     |
 |Total		    |      -	|          -15       |      0        |        -31    |     -13 |
 
+ The best concept selected is design idea 
+
+# JUSTIFICATION:
+
+|Design no 1        |	Objective	|Score given	 |Justification|
+|-------------------|-------------------|----------------|-------------|
+|                   |1)Balancing the machine|            |             |             
+|                   |2)Portability	|	         |             |             
+|	            |3)Display	        |                |             |
+|                   |4)Display|	         |             |             
+|                   |5) Cost	        |                |             |
+|Design no 2	       |    Objective	| Score given	 |Justification|
+|                      |1)Balancing the machine|         |             |                    
+|                      |2)Portability	        |                |             |
+|                      |3)Use of standard parts		|                |             |
+|                      |4)display	        |                |             |
+|Cost	               |      	|                |             |
+|Design no 3      |	Objective	|Score given	 |Justification|
+|Balancing the machine|		        |                |             |
+|Portability        |		        |                |             |
+|Display	    |   	        |                |             |
+|Use of standard parts|		        |                |             |
+|Cost	            |    	        |                |             |
+|    Design no 4       |    Objective	| Score given	 |Justification|
+|Balancing the machine |  		|                |             |             
+|Portability           |		|                |             |
+|Display               |	-	|                |             |
+|Cost	               |        	|                |             |
+|Use of standard parts |	        |                |             |
+
+
+
+
+
