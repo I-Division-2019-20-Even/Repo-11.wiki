@@ -59,6 +59,7 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |05|Giving signal for throwing disk.|
   |06|Rotating the disc.|
   |07|Holding the disk.|
+  |08|Throwing the multiple disks at a time.|
 
 **Problem definition version**:-
       Design a automatic Disc throwing machine and it should be portable and user-friendly.Machine should be less weighted and able to throw 5 disc's per minute and budget is upto 4000 Rs.Then disc should travel in the range of 4m to 6m and the  disc throwing machine should be made of wood/plastic.The machine should detect the disc and the disk placer should detect the size of the disc.
