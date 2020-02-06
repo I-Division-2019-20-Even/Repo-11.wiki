@@ -51,7 +51,7 @@
 |    Design no 4    |    Objective	| Score given	 |Justification|
 |                   |1)Balancing the machine|            |             |             
 |                   |2)Portability	|                |             |
-|                   |3)Display	-	|                |             |
+|                   |3)Display		|                |             |
 |                   |4)Use of standard parts|            |             |
 |                   |5)Cost             |                |             |
 
