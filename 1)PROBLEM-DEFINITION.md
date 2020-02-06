@@ -6,14 +6,16 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
 |      Questions       |       Answers       |Objective/Function/Constraint|
   |----------------------|---------------------|-----------------------------|
   |1. Should the machine be automatic or manual?|The machine should be automatic | Objective |
-  |2. Should the size of disc placer be varying or not.(For different disc size)?|The size of the disc placer can be varied according to the disc shape.| function |
+  |2.What should be the dimension of the disc to be placed?|                     | Constraint |
   |3. What is the maximum range you want to displace the disk?|It should travel in the  range of 4m to 6m.| Function |
   |4. What is the maximum budget required for disc throwing machine?|It costs nearly 4000 Rs.| Constraint |                        
   |5. Do you want any desired material for the making of disc thrower?| We would require wood/plastic type of material for the making of disc thrower|Constraint|
   |6. What should be the maximmum weight of machine?|It should be less than 5 kg.|Constraint|
   |7. Machine should be fixed or portable?|The machine should be portable.|Objective|
-  |8. What is the frequency of the disc you want to be thrown at a particular time?|The frequency of the disc to be thrown at particular time is 5 discs per minute.|objective|                               |                                                  
-  
+  |8. What is the frequency of the disc you want to be thrown at a particular time?|The frequency of the disc to be thrown at particular time is 5 discs per minute.|constraint|  
+  |9.Should the machine be user-friendly?|Yes,the machine should be user-friendly.|Objective|          
+                                                      
+        
  ## 1.2 Basic survey and requirements
   |   Observation from surveys      |             Requirements                    |
   |---------------------------------|---------------------------------------------|
@@ -29,7 +31,7 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |------|--------------|
   |01    |Machine should be automatic.|
   |02    |Machine should be portable.|
-  |03    |Machine should be user friendly.|
+  |03    |Machine should be user-friendly.|
  
 ## Problem definition version 1.1 :- 
       Design a automatic Disc throwing machine and it should be portable and user-friendly. 
@@ -43,16 +45,20 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |04|Enquire wood/plastic type of material for making of disc throwing machine.|
   |05|The disc should travel nearly 4m to 6m.|
 
-## Problem definition version 1.2:-
+**Problem definition version 1.2:-**
         Design a automatic Disc throwing machine and it should be portable and user-friendly.Machine should be less weighted and able to throw 5 disc's per minute and budget is upto 4000 Rs.Then disc should travel 4m to 6m and type of the disc throwing machine should be wood/plastic.
 
 ## 1.5 Establish Functions..
   |Sl.No|     Functions    |
   |-----|------------------|
   |01|Throwing the disc.|
-  |02|The disk placer size can be varied according to the disk size.|
-  |03|Detecting the disc.|
+  |02|The angle changing capability.|
+  |03|Moving disc to disc placer.|
+  |04|Moving discs to the disc placer.|
+  |05|Giving signal for throwing disk.|
+  |06|Rotating the disc.|
+  |07|Holding the disk.|
 
-## Problem definition version:-
+**Problem definition version**:-
       Design a automatic Disc throwing machine and it should be portable and user-friendly.Machine should be less weighted and able to throw 5 disc's per minute and budget is upto 4000 Rs.Then disc should travel in the range of 4m to 6m and the  disc throwing machine should be made of wood/plastic.The machine should detect the disc and the disk placer should detect the size of the disc.
 
