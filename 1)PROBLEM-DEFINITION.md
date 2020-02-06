@@ -53,7 +53,8 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |-----|------------------|
   |01|Throwing the disc.|
   |02|The angle changing capability.|
-  |03|Moving disc to disc placer.|
+  |03|Rotating the disc.|
+  |04|Detecting a particular target to be hit.|
   |04|Moving discs to the disc placer.|
   |05|Giving signal for throwing disk.|
   |06|Rotating the disc.|
