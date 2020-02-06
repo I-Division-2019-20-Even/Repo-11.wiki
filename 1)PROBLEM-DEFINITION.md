@@ -48,7 +48,7 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
 **Problem definition version 1.2:-**
         Design a automatic Disc throwing machine and it should be portable and user-friendly.Machine should be less weighted and able to throw 5 disc's per minute and budget is upto 4000 Rs.Then disc should travel 4m to 6m and type of the disc throwing machine should be wood/plastic.
 
-## 1.5 Establish Functions..
+## 1.5 Establish Functions:-
   |Sl.No|     Functions    |
   |-----|------------------|
   |01|Throwing the disc.|
