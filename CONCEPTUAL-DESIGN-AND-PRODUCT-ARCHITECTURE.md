@@ -6,19 +6,16 @@
   |Sl.No|     Functions    |
   |-----|------------------|
   |01|Disk throwing.|
-  |02|Detecting the shape.|
-  |03|Shape and size of disk.|
- |04|Holding the disk.|
-  |05|Generating force for throwing.|
-  |06|Rotating the disk.|
-|07|Angle changing capability|
-  |08|Given signal for thrown disk|
-  |09|Shape and size of disk.|
- |10|Throwing multiple disks at a time.|
-  |11|moving disk to disk placer|
-  |12|Detecting the goal to be hit.|
+  |02|Shape and size of disk.|
+ |03|Holding the disk.|
+  |04|Rotating the disk.|
+|05|Angle changing capability.|
+  |06|Given signal for thrown disk.|
+ |07|Throwing multiple disks at a time.|
+  |08|moving disk to disk placer.|
+  |09|Detecting the target to be hit.|
 
-## 1.2 FUNCION TREE:
+## 1.2 FUNCTION TREE:
 ![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
 ### SUB-FUNCTIONS:
 1.Loading the disk in machine.
