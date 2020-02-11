@@ -43,15 +43,15 @@
 |                   |4)angle	        |                |             |
 |	            |5)Cost   	        |                |             |
 |Design no 3        |	Objective	|Score given	 |Justification|
-|                   |1)Balancing the machine|    -9       |   It is not balanced,becauase we need to rotate the wheel keeping on fixed support          |
-|                   |2)Portability	|	-7       |    not possible it is fixed         |             
-|	            |3)angle        |            -5    |             |
+|                   |1)Balancing the machine|    -9       |   It is not balanced easily,becauase we need to rotate the wheel keeping on fixed support          |
+|                   |2)Portability	|	-7       |    it is not portable, it is fixed on support        |             
+|	            |3)angle        |            -5    |  there is bit complexity in setting the angle,because we cannot set angle particularly to the wheel           |
 |                   |4)Use of standard parts|	-6        |    there is usage of standard parts but its size is very much big so we cannot install standard parts         |
 |	            |5)Cost  	        |    -4          |     cost is very high to make the project        |
 |    Design no 4    |    Objective	| Score given	 |Justification|
-|                   |1)Balancing the machine|   0         | Compared to detum it is can be balanced.            |             
+|                   |1)Balancing the machine|   0         | Compared to detum it  can be balanced.            |             
 |                   |2)Portability	|      -7          | It is not portable.as it is fixed.            |
-|                   |3)angle		|     0           |             |
+|                   |3)angle		|     0           |  we can set the angle ,there is no much difficulty.           |
 |                   |4)Use of standard parts|-6            |  standar parts are used but cost is very high.       |
 |                   |5)Cost             |      0          |        cost is not very much high comparable to Datum     |
 
