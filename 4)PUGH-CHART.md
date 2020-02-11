@@ -31,11 +31,11 @@
 
 |   Design no 1     |	Objective	|Score given	 |Justification|
 |-------------------|-------------------|----------------|-------------|
-|                   |1)Balancing the machine|            |It is complicated to balance.As it is fixed on spring                   
-|                   |2)Portability	|	         |     Not possible .It is  fixed      |             
-|	            |3)Use of standard parts|	         |    There is usage of standard parts.Such as convayor belt,spring         |             
+|                   |1)Balancing the machine|  -          |It is complicated to balance.As it is fixed on spring                   
+|                   |2)Portability	|	-         |     Not possible .It is  fixed      |             
+|	            |3)Use of standard parts|	 -        |    There is usage of standard parts.Such as convayor belt,spring         |             
 |                   |4)Display	        |                |             |
-|                   |5) Cost	        |                |  cost is very high.           |
+|                   |5) Cost	        |  0              |  cost is very high.           |
 |  Design no 2	    |    Objective    	| Score given	 |Justification|
 |                   |1)Balancing the machine |           |             |      
 |                   |2)Portability      |                |             |
