@@ -33,27 +33,27 @@
 |-------------------|-------------------|----------------|-------------|
 |                   |1)Balancing the machine|  -          |It is complicated to balance.As it is fixed on spring                   
 |                   |2)Portability	|	-         |     Not possible .It is  fixed      |             
-|	            |3)Use of standard parts|	 -        |    There is usage of standard parts.Such as convayor belt,spring         |             
-|                   |4)Display	        |                |             |
+|	            |3)Use of standard parts|	 +        |    There is usage of standard parts.Such as convayor belt,spring         |             
+|                   |4)angle        |          -      |             |
 |                   |5) Cost	        |  0              |  cost is very high.           |
 |  Design no 2	    |    Objective    	| Score given	 |Justification|
 |                   |1)Balancing the machine |           |             |      
 |                   |2)Portability      |                |             |
 |                   |3)Use of standard parts|            |             |
-|                   |4)display	        |                |             |
+|                   |4)angle	        |                |             |
 |	            |5)Cost   	        |                |             |
 |Design no 3        |	Objective	|Score given	 |Justification|
-|                   |1)Balancing the machine|            |   It is not balanced,becauase we need to rotate the wheel keeping on fixed support          |
-|                   |2)Portability	|	         |    not possible it is fixed         |             
-|	            |3)Display 	        |                |             |
-|                   |4)Use of standard parts|	         |    there is usage of standard parts but its size is very much big so we cannot install standard parts         |
-|	            |5)Cost  	        |                |     cost is very high to make the project        |
+|                   |1)Balancing the machine|    -        |   It is not balanced,becauase we need to rotate the wheel keeping on fixed support          |
+|                   |2)Portability	|	-         |    not possible it is fixed         |             
+|	            |3)angle        |            -    |             |
+|                   |4)Use of standard parts|	-        |    there is usage of standard parts but its size is very much big so we cannot install standard parts         |
+|	            |5)Cost  	        |    0            |     cost is very high to make the project        |
 |    Design no 4    |    Objective	| Score given	 |Justification|
-|                   |1)Balancing the machine|            | Compared to detum it is can be balanced.            |             
-|                   |2)Portability	|                | It is not portable.as it is fixed.            |
-|                   |3)Display		|                |             |
-|                   |4)Use of standard parts|            |  standar parts are used but cost is very high.       |
-|                   |5)Cost             |                |        cost is not very much high comparable to Datum     |
+|                   |1)Balancing the machine|   0         | Compared to detum it is can be balanced.            |             
+|                   |2)Portability	|      -          | It is not portable.as it is fixed.            |
+|                   |3)angle		|     0           |             |
+|                   |4)Use of standard parts|-            |  standar parts are used but cost is very high.       |
+|                   |5)Cost             |      0          |        cost is not very much high comparable to Datum     |
 
 
 
