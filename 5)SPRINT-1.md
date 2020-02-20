@@ -1,1 +1,15 @@
 # 1)BILL OF MATERIALS:
+|S.NO.|	PART NAME|	MATERIAL WITH WHICH THE PART IS MADE UP OF|	DESCRIPITION	|QUANTITY|	
+|--|--|--|--|--|
+|1|	Main body	|       Foam Sheet|	High density(10mm)|	1	|
+|2|	DC Motor	|-	|12V 200rpm|	4	|
+|3|	Servo	        |-	|SG 90	|2	|
+|4|	Arduino	|    -    |	ARDUINO MEGA 2560|1	|
+|5|      Disc	|   -     |  plastic| 5|
+|6|	Wheel|	Rubber|	DIAMETER               12  CM	|1|
+|7| Stepper motor with driver module ULN2003|  ---  |5 V |  1|
+|8|	Bread Board	|-|	-|	1|	
+|9|	Bluetooth module|-	|	HC05/06|	1|	
+|10|	Jumper wire	|	-|Male to Female|	40|	
+|11|	Balancing platform	|Acrylic sheet|	-|	|3|	
+|12|	Support rods	|ALUMINIUM|	8MM|	4|
