@@ -1,3 +1,10 @@
+# CIRCUIT DIAGRAM
+1.MOTIONAL UNIT.
+ ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)]
+
+
+
+
 # 1)BILL OF MATERIALS:
 |S.NO.|	PART NAME|	MATERIAL WITH WHICH THE PART IS MADE UP OF|	DESCRIPITION	|QUANTITY|	
 |--|--|--|--|--|
