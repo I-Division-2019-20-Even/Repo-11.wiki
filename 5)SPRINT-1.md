@@ -1,3 +1,19 @@
+# 1)3D MODELING OF DISC THROWING MACHINE:
+
+![base 1](https://user-images.githubusercontent.com/60095899/75562379-7c81b880-5a6e-11ea-98af-af88faa2e39e.PNG)
+![base](https://user-images.githubusercontent.com/60095899/75562420-902d1f00-5a6e-11ea-99ca-fe8379d4dc68.PNG)
+![holder](https://user-images.githubusercontent.com/60095899/75562517-b3f06500-5a6e-11ea-8050-23402fa2bd9a.PNG)
+![lowerbase](https://user-images.githubusercontent.com/60095899/75562531-bd79cd00-5a6e-11ea-9cf0-b20e467185e2.PNG)
+
+
+
+
+
+
+
+
+
+
 # 1) CIRCUIT DIAGRAM:
 1.MOTIONAL UNIT:
  ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)
