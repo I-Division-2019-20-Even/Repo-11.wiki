@@ -11,7 +11,12 @@
 ![wheel](https://user-images.githubusercontent.com/60095899/75569787-ccb34780-5a7b-11ea-8592-e06c93201dd2.PNG)
 
 
-# ASSEMBLED DISC THRWOING MODEL:
+# ASSEMBLED DISC THROWING MODEL:
+
+![THE DISC THROWING MACHINE MODEL](https://user-images.githubusercontent.com/60095899/75570464-36802100-5a7d-11ea-895c-312e6ef436ea.PNG)
+
+
+
 
 
 
