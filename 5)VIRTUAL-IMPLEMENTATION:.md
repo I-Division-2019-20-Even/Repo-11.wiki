@@ -1,15 +1,28 @@
 # _SUBSYSTEM _1:BALANCING OF DISC THROWING MACHINE__
 
-![base 1](https://user-images.githubusercontent.com/60095899/75562379-7c81b880-5a6e-11ea-98af-af88faa2e39e.PNG)
-![base](https://user-images.githubusercontent.com/60095899/75562420-902d1f00-5a6e-11ea-99ca-fe8379d4dc68.PNG)
+****BASE** 1**:![base 1](https://user-images.githubusercontent.com/60095899/75562379-7c81b880-5a6e-11ea-98af-af88faa2e39e.PNG)
+**BASE:**![base](https://user-images.githubusercontent.com/60095899/75562420-902d1f00-5a6e-11ea-99ca-fe8379d4dc68.PNG)
+
+**HOLDER:**
 ![holder](https://user-images.githubusercontent.com/60095899/75562517-b3f06500-5a6e-11ea-8050-23402fa2bd9a.PNG)
+
+**LOWERBASE:**
 ![lowerbase](https://user-images.githubusercontent.com/60095899/75562531-bd79cd00-5a6e-11ea-9cf0-b20e467185e2.PNG)
+
+**POLE:**
 ![pole](https://user-images.githubusercontent.com/60095899/75569719-ab525b80-5a7b-11ea-85ac-54802bc5ea4c.PNG)
 
 # _SUBSYSTEM 2:LOADING OF DISC THROWING MACHINE_
+**GLASSPLANE:**
 ![glassplane](https://user-images.githubusercontent.com/60095899/75569737-b4dbc380-5a7b-11ea-97b0-bcf97574341b.PNG)
+
+**ANGLE:**
 ![ANGLE](https://user-images.githubusercontent.com/60095899/75569754-c02eef00-5a7b-11ea-9cfa-8108ad94d014.PNG)
+
+**STEPPER:**
 ![Stepper](https://user-images.githubusercontent.com/60095899/75569767-c45b0c80-5a7b-11ea-9e06-44bcfb553cd7.PNG)
+
+**WHEEL:**
 ![wheel](https://user-images.githubusercontent.com/60095899/75569787-ccb34780-5a7b-11ea-8592-e06c93201dd2.PNG)
 
 
