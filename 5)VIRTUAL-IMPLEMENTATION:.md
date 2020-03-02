@@ -77,3 +77,14 @@
 |10|	Jumper wire	|	-|Male to Female|	40|	
 |11|	Balancing platform	|Acrylic sheet|	-|	|3|	
 |12|	Support rods	|ALUMINIUM|	8MM|	4|
+
+
+
+
+|Sl.NO|Subsystem Name|3D Model|Circuit|Flow chart|BOM|
+|-----|--------------|--------|-------|----------|---|
+|01|Base|  Yes    |       - |   -     |     Yes|
+|02|Holder|Yes|Yes|Yes|Yes|
+|03|Pole|Yes|-|-|Yes|
+|04|Glass plane|Yes|-|-|Yes|
+|05|Wheel|Yes|Yes|Yes|Yes|
