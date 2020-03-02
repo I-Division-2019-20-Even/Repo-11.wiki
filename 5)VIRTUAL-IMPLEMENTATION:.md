@@ -34,7 +34,7 @@
 # _FLOWCHART OF DISC THROWING MACHINE:_
 
 
-![Screenshot (18)](https://user-images.githubusercontent.com/60095899/75668433-57c05780-5c9f-11ea-8f24-2a1c2723ac8f.png)
+![Screenshot (20)](https://user-images.githubusercontent.com/60095899/75671493-d5d32d00-5ca4-11ea-85f5-daeb9043c57d.png)
 
 
 
