@@ -35,4 +35,7 @@
 |power|Pneumatic ![io](https://library.automationdirect.com/wp-content/uploads/bfi_thumb/Pneumatic-FRL-and-manifold-o311r07ou4104uv5xblaz2p0n0z5fth283w3dg0ens.jpg)|Spring ![we](https://p.globalsources.com/IMAGES/PDT/B1006764109/Extension-Spring.jpg)|Electrical motor ![as](https://d2804cwrfcn5gd.cloudfront.net/image/image/data/products/galt/motors/tefc3-700x700.jpg)|Hydraulic ![dds](http://www.engineersjournal.ie/wp-content/uploads/2018/04/hydraulic-ram.png)|
 ## DESIGNS:
 ![1](https://user-images.githubusercontent.com/60041763/75639889-de9e1180-5c58-11ea-8da7-33ada978946d.jpg)
+![IMG_20200302_073304_1](https://user-images.githubusercontent.com/60041763/75639940-0f7e4680-5c59-11ea-9d42-146b8c4f1bc6.jpg)
+![IMG_20200302_073210](https://user-images.githubusercontent.com/60041763/75639943-11480a00-5c59-11ea-9c48-4289bd8ec56b.jpg)
+![IMG_20200302_073103](https://user-images.githubusercontent.com/60041763/75639949-16a55480-5c59-11ea-9a9f-ae7ab71a7041.jpg)
 
