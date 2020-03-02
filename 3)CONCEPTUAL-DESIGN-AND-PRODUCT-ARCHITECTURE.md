@@ -34,4 +34,5 @@
 |Adjustment|Gear crank  ![r](https://www.simscale.com/api/v1/projects/vsriv90/rod_crank_gear_mechanism-_master_1/f1c3c6e6-bea3-4065-a40c-ec99a38bb89b/screenshot/post-processor-screenshot.png) |Pin hole  ![opp](https://www.thorlabs.com/images/TabImages/AP180_App3_780_tab.jpg)|locking hinge ![tr](https://ae01.alicdn.com/kf/HTB1K8MsQVXXXXakXVXXq6xXFXXXh/Furniture-hardware-folding-hinge-90-degree-locking-and-180-degree-locking-mechanism-for-table.jpg)|Sliding feet| 
 |power|Pneumatic ![io](https://library.automationdirect.com/wp-content/uploads/bfi_thumb/Pneumatic-FRL-and-manifold-o311r07ou4104uv5xblaz2p0n0z5fth283w3dg0ens.jpg)|Spring ![we](https://p.globalsources.com/IMAGES/PDT/B1006764109/Extension-Spring.jpg)|Electrical motor ![as](https://d2804cwrfcn5gd.cloudfront.net/image/image/data/products/galt/motors/tefc3-700x700.jpg)|Hydraulic ![dds](http://www.engineersjournal.ie/wp-content/uploads/2018/04/hydraulic-ram.png)|
 ## DESIGNS:
+![1](https://user-images.githubusercontent.com/60041763/75639889-de9e1180-5c58-11ea-8da7-33ada978946d.jpg)
 
