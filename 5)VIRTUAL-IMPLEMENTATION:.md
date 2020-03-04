@@ -14,10 +14,20 @@
 
 # _FLOWCHART OF DISC THROWING MACHINE:_
 
-
 ![Screenshot (20)](https://user-images.githubusercontent.com/60095899/75671493-d5d32d00-5ca4-11ea-85f5-daeb9043c57d.png)
 
 
+
+# **Code to run stepper motor**:![Screenshot (22)](https://user-images.githubusercontent.com/60095899/75842315-f78ff980-5df5-11ea-9b49-7d01b07d9a2c.png)
+
+
+
+# **Code to run dc motor**:
+![Screenshot (24)](https://user-images.githubusercontent.com/60095899/75842497-74bb6e80-5df6-11ea-8cc4-c1b5dc6b3cb7.png)
+
+
+# **Code to blink LED**:
+![Screenshot (26)](https://user-images.githubusercontent.com/60095899/75842510-7dac4000-5df6-11ea-82ca-ba401266ddff.png)
 
 
 
