@@ -4,6 +4,8 @@
 ![Screenshot (49)](https://user-images.githubusercontent.com/60041763/75840292-e690b980-5df0-11ea-9ec1-a36bdb788ab0.png)
 # _SUBSYSTEM _3:disk holding part
 ![Screenshot (51)](https://user-images.githubusercontent.com/60041763/75840530-79c9ef00-5df1-11ea-9430-1a12f1511f9f.png)
+# _SUBSYSTEM _3:Lower base
+![base](https://user-images.githubusercontent.com/60041763/75840856-3f148680-5df2-11ea-9633-ad37256d5c18.png)
 
 # ASSEMBLED DISC THROWING MODEL:
 ![final](https://user-images.githubusercontent.com/60041763/75839566-1ccd3980-5def-11ea-9bfe-40b20cb32e5d.png)
