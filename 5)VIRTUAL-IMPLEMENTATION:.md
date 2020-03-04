@@ -64,8 +64,8 @@
 ## MATRIX
 |Sl.NO|Subsystem Name|3D Model|Circuit|Flow chart|BOM|
 |-----|--------------|--------|-------|----------|---|
-|01|Base|  Yes    |       - |   -     |     Yes|
-|02|Holder|Yes|Yes|Yes|Yes|
-|03|Pole|Yes|-|-|Yes|
-|04|Glass plane|Yes|-|-|Yes|
+|01|Loading mechanism|  Yes    |yes |   -     |     Yes|
+|02|Angle mechanism|Yes|Yes|Yes|Yes|
+|03|Disk holding part|Yes|-|-|Yes|
+|04|lower base|Yes|-|-|Yes|
 |05|Wheel|Yes|Yes|Yes|Yes|
