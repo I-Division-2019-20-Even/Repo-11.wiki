@@ -25,24 +25,7 @@
 # **Code to run dc motor**:
 ![Screenshot (24)](https://user-images.githubusercontent.com/60095899/75842497-74bb6e80-5df6-11ea-8cc4-c1b5dc6b3cb7.png)
 
-
-# **Code to blink LED**:
-![Screenshot (26)](https://user-images.githubusercontent.com/60095899/75842510-7dac4000-5df6-11ea-82ca-ba401266ddff.png)
-
-
-
-
-              
-
-
-
-
-
-
-
-
-
-
+           
 # 1) CIRCUIT DIAGRAM:
 1.MOTIONAL UNIT:
  ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)
