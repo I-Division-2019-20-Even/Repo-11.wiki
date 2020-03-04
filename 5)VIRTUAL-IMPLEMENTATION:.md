@@ -66,5 +66,5 @@
 |-----|--------------|--------|-------|----------|---|
 |01|Loading mechanism|  Yes    |yes |   yes     |     Yes|
 |02|Angle mechanism|Yes|Yes|Yes|Yes|
-|03|Disk holding part|Yes|yes|-|Yes|
+|03|Disk holding part|Yes|Yes|Yes|Yes|
 |04|lower base|Yes|-|-|Yes|
