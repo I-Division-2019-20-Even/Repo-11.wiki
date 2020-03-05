@@ -28,11 +28,11 @@
 
 # **Code to run stepper motor**:![Screenshot (22)](https://user-images.githubusercontent.com/60095899/75842315-f78ff980-5df5-11ea-9b49-7d01b07d9a2c.png)
 
-
-
 # **Code to run dc motor**:
 ![Screenshot (24)](https://user-images.githubusercontent.com/60095899/75842497-74bb6e80-5df6-11ea-8cc4-c1b5dc6b3cb7.png)
 
+# **Code to blink led light**:
+![Screenshot (26)](https://user-images.githubusercontent.com/60095899/75996597-18566d00-5f24-11ea-9389-0983a3445a9e.png)
            
 # 1) CIRCUIT DIAGRAM:
 1.MOTIONAL UNIT:
