@@ -32,6 +32,8 @@
 ![](https://user-images.githubusercontent.com/60057098/79322262-3606f100-7f2a-11ea-997c-e50e61f51a1e.jpg)
 
 # **flowchart to run dc motor**:
+![](https://user-images.githubusercontent.com/59835665/75813479-0b1b7000-5db6-11ea-88a0-2f61c53a2208.PNG)
+
 
 
 
