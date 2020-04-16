@@ -34,10 +34,7 @@
 # **flowchart to run dc motor**:
 ![](https://user-images.githubusercontent.com/59835665/75813479-0b1b7000-5db6-11ea-88a0-2f61c53a2208.PNG)
 
-
-
-
-
+![](https://user-images.githubusercontent.com/59835665/75813169-8b8da100-5db5-11ea-82d4-85942696fa9f.jpeg)
 
 # **flowchart to run servo motor:**
 ![](https://user-images.githubusercontent.com/59871026/79369805-2eb60680-7f6f-11ea-9904-d8a6a0b13c6d.PNG)
