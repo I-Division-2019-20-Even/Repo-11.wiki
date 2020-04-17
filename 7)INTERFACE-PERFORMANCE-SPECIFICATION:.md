@@ -2,7 +2,7 @@
 ## SUB-SYSTEMS IDENTIFIED:
 ## 1)Motional Unit.
 ## 2)Balancing Unit. 
-## 3)Hnadling unit.
+## 3)HaNdling unit.
 MOTIONAL UNIT	BALANCING UNIT H
 Material Interaction	√
 Data Interaction	
