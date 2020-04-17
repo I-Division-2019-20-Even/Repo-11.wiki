@@ -1,16 +1,16 @@
-# SUBSYSTEM 1:Launching part
+# PART 1(SUBSYSTEM 1):LAUNCHING UNIT:
 
 ![Screenshot (47)](https://user-images.githubusercontent.com/60041763/75839941-083d7100-5df0-11ea-97e8-099ab99c94b9.png)
 
-# SUBSYSTEM 2:Angle mechanism
+# PART 2(SUBSYSTEM 2):AIMING UNIT:
 
 ![Screenshot (49)](https://user-images.githubusercontent.com/60041763/75840292-e690b980-5df0-11ea-9ec1-a36bdb788ab0.png)
 
-# SUBSYSTEM 3:disk holding part
+# PART 3:DISK HOLDING PART WITH STEPPER MOTOR AS LOADING UNIT:
 
 ![Screenshot (51)](https://user-images.githubusercontent.com/60041763/75840530-79c9ef00-5df1-11ea-9430-1a12f1511f9f.png)
 
-# SUBSYSTEM 4:Lower base
+# PART 4:LOWERBASE:
 
 ![base](https://user-images.githubusercontent.com/60041763/75840856-3f148680-5df2-11ea-9633-ad37256d5c18.png)
 
@@ -42,9 +42,9 @@
 ![](https://user-images.githubusercontent.com/59835665/75814714-3c953b00-5db8-11ea-95b3-013e2750a738.jpeg)
 
 # 1) CIRCUIT DIAGRAM:
-1.MOTIONAL UNIT:
+1.LAUNCHING  UNIT:
  ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)
-2.HANDLING UNIT:
+2.AIMING UNIT:
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
 
 
@@ -77,15 +77,18 @@
 |03|Disk holding part|Yes|Yes|Yes|Yes|
 |04|lower base|Yes|-|-|Yes|
 
-# Motor sizing
-## For DC MOTOR
+# Motor sizing for DC motor:
 T=mgD/2
 T=5*0.02/2
-T=0.05.
+T=0.05Nm.
+
+# For DC motor there is no requirement of battery sizing since we don't use adapter.
+
+# Motor sizing for stepper motor:
 RPM of DC motor =1000rpm
 ### For stepper motor
 F=0.6*0.5
 f=0.3N
 T=F*D/2
 T=0.3*0.01/2
-T=0.0015.
+T=0.0015Nm.
