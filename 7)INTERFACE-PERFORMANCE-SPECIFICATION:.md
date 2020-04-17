@@ -3,11 +3,11 @@
 ## 1)Aiming Unit.
 ## 2)Loading Unit. 
 ## 3)Launching unit.
-AIMING UNIT	     LOADING UNIT   LAUNCHING UNIT
+                       AIMING UNIT   LOADING UNIT   LAUNCHING UNIT
 Material Interaction	√
-Data Interaction	
+Data Interaction	√
 Spatial Interaction	√
- UNIT	MOTIONAL UNIT
+LAUNCHING UNIT     	MOTIONAL UNIT
 Material Interaction	√
 Data Interaction	
 Spatial Interaction	√
