@@ -1,13 +1,13 @@
 # INTERFACE PERFORMANCE SPECIFICATION
 ## SUB-SYSTEMS IDENTIFIED:
-## 1)Motional Unit.
-## 2)Balancing Unit. 
-## 3)HaNdling unit.
-MOTIONAL UNIT	BALANCING UNIT H
+## 1)Aiming Unit.
+## 2)Loading Unit. 
+## 3)Launching unit.
+AIMING UNIT	     LOADING UNIT   LAUNCHING UNIT
 Material Interaction	√
 Data Interaction	
 Spatial Interaction	√
-BALANCING UNIT	MOTIONAL UNIT
+ UNIT	MOTIONAL UNIT
 Material Interaction	√
 Data Interaction	
 Spatial Interaction	√
