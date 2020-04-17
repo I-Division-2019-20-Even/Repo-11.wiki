@@ -76,3 +76,16 @@
 |02|Angle mechanism|Yes|Yes|Yes|Yes|
 |03|Disk holding part|Yes|Yes|Yes|Yes|
 |04|lower base|Yes|-|-|Yes|
+
+# Motor sizing
+## For DC MOTOR
+T=mgD/2
+T=5*0.02/2
+T=0.05.
+RPM of DC motor =1000rpm
+### For stepper motor
+F=0.6*0.5
+f=0.3N
+T=F*D/2
+T=0.3*0.01/2
+T=0.0015.
