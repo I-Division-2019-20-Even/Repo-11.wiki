@@ -47,6 +47,7 @@
 2.AIMING UNIT:
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
 
+# CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
 
 
 
