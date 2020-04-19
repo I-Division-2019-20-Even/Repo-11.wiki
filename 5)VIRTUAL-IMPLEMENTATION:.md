@@ -26,23 +26,23 @@
 
 
 
-# **Flowchart to run stepper motor**:
+# **Flowchart to run stepper motor(LOADING UNIT)**:
 ![Screenshot (22)](https://user-images.githubusercontent.com/60095899/75842315-f78ff980-5df5-11ea-9b49-7d01b07d9a2c.png)
 
 ![](https://user-images.githubusercontent.com/60057098/79322262-3606f100-7f2a-11ea-997c-e50e61f51a1e.jpg)
 
-# **flowchart to run dc motor**:
+# **flowchart to run dc motor(LAUNCHING UNIT)**:
 ![](https://user-images.githubusercontent.com/59835665/75813479-0b1b7000-5db6-11ea-88a0-2f61c53a2208.PNG)
 
 ![](https://user-images.githubusercontent.com/59835665/75813169-8b8da100-5db5-11ea-82d4-85942696fa9f.jpeg)
 
-# **flowchart to run servo motor:**
+# **flowchart to run servo motor(AIMING UNIT):**
 ![](https://user-images.githubusercontent.com/59871026/79369805-2eb60680-7f6f-11ea-9904-d8a6a0b13c6d.PNG)
 
 ![](https://user-images.githubusercontent.com/59835665/75814714-3c953b00-5db8-11ea-95b3-013e2750a738.jpeg)
 
 # 1) CIRCUIT DIAGRAM:
-1.LAUNCHING  UNIT:
+1.LAUNCHING WITH LOADING UNIT:
  ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)
 2.AIMING UNIT:
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
