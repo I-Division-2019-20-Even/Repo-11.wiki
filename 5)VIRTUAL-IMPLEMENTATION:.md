@@ -48,6 +48,8 @@
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
 
 # CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
+![Screenshot (128)](https://user-images.githubusercontent.com/60095899/79695776-5ae6c580-8296-11ea-934f-8d6b9ac436c2.png)
+
 
 
 
