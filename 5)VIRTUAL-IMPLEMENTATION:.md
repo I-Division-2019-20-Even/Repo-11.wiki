@@ -77,19 +77,20 @@
 |03|Disk holding part|Yes|Yes|Yes|Yes|
 |04|lower base|Yes|-|-|Yes|
 
-# Motor sizing for DC motor:
-T=mgD/2
-T=5*0.02/2
-T=0.05Nm.
+#  Motor sizing for DC motor:
+_T=mgD/2_
+_T=5*0.02/2_
+_T=0.05Nm._
 
-# For DC motor there is no requirement of battery sizing since we don't use adapter.
+**For DC motor there is no requirement of battery sizing since we don't use adapter.**
 
-RPM of DC motor =1000 rpm
-###  Motor sizing For stepper motor:
-F=0.6*0.5
-f=0.3N
-T=F*D/2
-T=0.3*0.01/2
-T=0.0015Nm.
+RPM of DC motor =1000 rpm.
+
+# Motor sizing For stepper motor:
+_F=0.6*0.5_
+_f=0.3N_
+_T=F*D/2_
+_T=0.3*0.01/2_
+_T=0.0015Nm._
 
 
