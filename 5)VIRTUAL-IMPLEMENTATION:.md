@@ -84,11 +84,12 @@ T=0.05Nm.
 
 # For DC motor there is no requirement of battery sizing since we don't use adapter.
 
-# Motor sizing for stepper motor:
-RPM of DC motor =1000rpm
-### For stepper motor
+RPM of DC motor =1000 rpm
+###  Motor sizing For stepper motor:
 F=0.6*0.5
 f=0.3N
 T=F*D/2
 T=0.3*0.01/2
 T=0.0015Nm.
+
+
