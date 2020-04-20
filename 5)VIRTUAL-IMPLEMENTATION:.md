@@ -42,10 +42,12 @@
 ![](https://user-images.githubusercontent.com/59835665/75814714-3c953b00-5db8-11ea-95b3-013e2750a738.jpeg)
 
 # 1) CIRCUIT DIAGRAM:
-1.LAUNCHING WITH LOADING UNIT:
+_**1.LAUNCHING UNIT:**_
  ![Aurdino ckt](https://user-images.githubusercontent.com/59991948/74926286-a813fb80-53fb-11ea-8afe-fb8224c9f0c4.jpg)
-2.AIMING UNIT:
+_**2.AIMING UNIT:**_
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
+_**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.githubusercontent.com/60095899/79715714-15f07c80-82f2-11ea-8c10-000205bc7ca1.png)
+
 
 # CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
 ![Screenshot (128)](https://user-images.githubusercontent.com/60095899/79695776-5ae6c580-8296-11ea-934f-8d6b9ac436c2.png)
@@ -58,8 +60,8 @@
 |S.NO.|	PART NAME|	MATERIAL WITH WHICH THE PART IS MADE UP OF|	DESCRIPITION	|QUANTITY|	
 |--|--|--|--|--|
 |1|	Main body	|       Foam Sheet|	High density(10mm)|	1	|
-|2|	DC Motor	|-	|12V 200rpm|	4	|
-|3|	Servo	        |-	|SG 90	|2	|
+|2|	DC Motor	|-	|12V 200rpm|	2	|
+|3|	Servo	        |-	|SG 90	|1	|
 |4|	Arduino	|    -    |	ARDUINO MEGA 2560|1	|
 |5|      Disc	|   -     |  plastic| 5|
 |6|	Wheel|	Rubber|	DIAMETER               12  CM	|1|
