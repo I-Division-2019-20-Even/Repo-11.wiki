@@ -79,4 +79,4 @@ For knowing the launching mechanism refer to the following link:
  * Abhijit  Mahapatra,  Avik  Chatterjee,  
 Shibendu  Shekhar  Roy (2009),  Modeling  and  Simulation  of  a  Ball  Throwing Machine,  14th  National  Conference  on  Machines  and Mechanisms (NaCoMM09), pp 401-404. 
 * Jonathan  R.  Potts  &  William  J.  Crowthert  (2002),  Frisbee Aerodynamics,    American  Institute  of  Aeronautics  and Astronautics,  Fluid  Mechanics  Research  Group,  School  of Engineering,  University  of Manchester,  U.K.  , AIAA-2002-315. 
-* Sarah  Ann  Hummel (2003),  Frisbee  Flight  Simulation  and Throw  Biomechanic,  THESIS  Submitted  in  partial satisfaction of  the requirements for  the degree  of   Master
+* Sarah  Ann  Hummel (2003),  Frisbee  Flight  Simulation  and Throw  Biomechanic,  THESIS  Submitted  in  partial satisfaction of  the requirements for  the degree of Master
