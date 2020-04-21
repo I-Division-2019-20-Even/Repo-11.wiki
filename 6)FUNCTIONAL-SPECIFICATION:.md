@@ -6,3 +6,4 @@
 |3	 |Accelerate the discs      |	     Circular piece of wood surrounded by rubber that provides friction with the disk(contact) for providing speed    |
 |4	 |Launching of discs at different angles|Disk rotates 35 deg clockwise and counter clockwise from middle axis to change the direction of throwing|
 |5	 |Turning the machine on/off|   Closing the input signal for aborting          |
+|6	 |Variation in the aiming angle |   Giving input to the pan tilt system of certain angle for accurate aiming          |
