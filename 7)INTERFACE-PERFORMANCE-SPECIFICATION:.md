@@ -26,7 +26,7 @@ _**Interface performance specifications:**_
 |Loading with holding unit	         |                Launching unit	             |           Aiming(Angle changing capability) unit             |
 |------------------------|---------------------------------------------------|------------------------------------|
 |Material interaction	|Material: Disc(6 CM diameter, 3 mm  thickness).Disc is pushed into the launching unit.|Material: Disc(6 CM diameter, 3 mm thickness).Disc is loaded from Disc holder below which the pan tilt servo tilts the disc table to certain angle.|
-|Data interaction|	sends launcher position data (digital)|---------------------------------------------------|
+|Data interaction|	sends launcher position data (digital)|IT doesn't send or receive any data.|
 |Spatial interaction|	Degrees of freedom: 1 (linear motion of disc).Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.|Degrees of freedom: 1 (linear motion of disc).Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.|                                                
                                                                         
 _**Interface performance specifications:**_
@@ -40,5 +40,5 @@ _**Interface performance specifications:**_
 |Aiming(Angle changing capability)unit	|Loading  with holding unit	|Launching unit|
 |---------------------------------------|-------------------------------|--------------|
 |Material interaction|------------------|Material: Disc(6 CM diameter, 3 mm thickness). Disc is pushed into launching unit from disk holder by tilting the disk table through pan tilt servo. |
-|Data interaction|----------------------| sends availability of disc data (digital)|
+|Data interaction|it doesn't send or receive any data.| sends availability of disc data (digital)|
 |Spatial interaction| Degrees of freedom: 1 (linear motion of disc).Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.|Degrees of freedom: 0.Sub systems are connected to each other with no degrees of freedom|
