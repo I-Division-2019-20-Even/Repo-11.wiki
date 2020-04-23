@@ -82,20 +82,81 @@ _**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.gi
 |03|Disk holding part|Yes|Yes|Yes|Yes|
 |04|lower base|Yes|-|-|Yes|
 
-#  Motor sizing for DC motor:
-_T=mgD/2_
-_T=5*0.02/2_
-_T=0.05Nm._
+# Motor sizing and Battery sizing:
 
-**For DC motor there is no requirement of battery sizing since we don't use adapter.**
+## Stepper motor:
 
-RPM of DC motor =1000 rpm.
+**i)Motor sizing:**
 
-# Motor sizing For stepper motor:
-_F=0.6*0.5_
-_f=0.3N_
-_T=F*D/2_
-_T=0.3*0.01/2_
-_T=0.0015Nm._
+Calculated torque = 3.5280 Kg-cm
 
+Considering Torque = 4.2Kg-cm
 
+N = (Step angle in deg * Steps per second)/6 = (1.8 * 1)
+= 1.8 rpm
+
+**ii)Battery sizing:**
+
+Power = (2 * pi * N * T)/60 = (2 * 3.14 * 1.8 * 4.2 * (10^-2))/60
+
+= 0.7917 Watt
+
+## DC motor:
+
+**i)motor sizing:**
+
+Weight of a ball = 2.7 * (10^-3)Kg
+
+Weight of a wheel = 40 * (10^-3)Kg
+
+Radius of a wheel = 4 cm
+
+Force, F = (Weight of wheel + friction between wheel and ball) = (mg + μN)
+
+= ((40 * 9.8 * (10^-3)) + 0.5 * 2.7 * (10^-3))
+
+= 0.3934 N
+
+Torque, T = F * r = 0.3934 * 4
+
+= 1.5736 Kg-cm
+
+(Torque) * (Safety factor)
+
+= 1.5736 * 1.5
+
+= 2.3604 Kg-cm
+
+So, N=60 rpm
+
+**ii)Battery sizing:**
+
+Power = (2 * pi * N * T)/60 = (2 * 3.14 * 60 * 2.3604 * (10^-2))/60
+
+= 0.1483 Watt
+
+## Servo motor:
+
+**i)Motor sizing:**
+
+Torque = 9.4Kg-cm
+
+Operating speed = 0.20sec/deg
+
+N = 0.20*0.6
+
+= 0.12 rpm
+
+**ii)Battery sizing:**
+
+Power = (2 *pi * N * T)/60 = (2 * 3.14 * 0.12 * 9.4 * (10^-2))/60
+
+= 0.0012 Watt
+
+**Total Power Consumption:**
+
+P = 0.7917 + 0.1483 + 0.0012
+
+= 0.9412 Watt
+
+ 
