@@ -18,7 +18,8 @@
 
 # ASSEMBLED DISC THROWING MODEL:
 
-![final](https://user-images.githubusercontent.com/60041763/75839566-1ccd3980-5def-11ea-9bfe-40b20cb32e5d.png)
+![image](https://user-images.githubusercontent.com/60095899/82114930-41de1100-977d-11ea-81ef-1742726edc78.png)
+
 
 
 
