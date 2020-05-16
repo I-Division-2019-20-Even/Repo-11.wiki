@@ -1,6 +1,8 @@
 # PART 1(SUBSYSTEM 1):-LAUNCHING UNIT:
 
-![Screenshot (47)](https://user-images.githubusercontent.com/60041763/75839941-083d7100-5df0-11ea-97e8-099ab99c94b9.png)
+
+![Screenshot (462)](https://user-images.githubusercontent.com/60095899/82114677-dfd0dc00-977b-11ea-8d43-be6b9307ff48.png)
+
 
 # PART 2(SUBSYSTEM 2):-AIMING UNIT:
 
