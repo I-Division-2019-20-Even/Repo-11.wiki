@@ -52,7 +52,7 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |03|Holding the disk.|
   |04|Throwing single disc at a time.|
   |05|loading of discs.|
-  |06|Acclerate the discs.|
+  |06|Accelerate the discs.|
   |07|Variation in angle can be done.|
 
 **Problem definition version**:-
