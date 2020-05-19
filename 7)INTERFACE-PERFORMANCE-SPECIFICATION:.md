@@ -39,6 +39,6 @@ _**Interface performance specifications:**_
 _**Interface performance specifications:**_
 |Aiming(Angle changing capability)unit	|Loading unit	|Launching unit|
 |---------------------------------------|-------------------------------|--------------|
-|Material interaction|------------------|Material: Disc(6 CM diameter, 3 mm thickness). Disc is pushed into launching unit from disk holder by tilting the disk table through pan tilt servo. |
+|Material interaction|------------------|Material: Disc(6 CM diameter, 3 mm thickness). Disc is pushed into launching unit from disk holder by tilting the disk table through pan tilt servo where led light glows indicating that disk is being thrown or not. |
 |Data interaction|it doesn't send or receive any data.| sends availability of disc data (digital)|
 |Spatial interaction| Degrees of freedom: 1 (linear motion of disc).Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.|Degrees of freedom: 0.Sub systems are connected to each other with no degrees of freedom|
