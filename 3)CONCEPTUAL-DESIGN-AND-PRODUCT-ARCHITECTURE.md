@@ -35,14 +35,14 @@
 |power|Pneumatic ![io](https://library.automationdirect.com/wp-content/uploads/bfi_thumb/Pneumatic-FRL-and-manifold-o311r07ou4104uv5xblaz2p0n0z5fth283w3dg0ens.jpg)|Spring ![we](https://p.globalsources.com/IMAGES/PDT/B1006764109/Extension-Spring.jpg)|Electrical motor ![as](https://d2804cwrfcn5gd.cloudfront.net/image/image/data/products/galt/motors/tefc3-700x700.jpg)|Hydraulic ![dds](http://www.engineersjournal.ie/wp-content/uploads/2018/04/hydraulic-ram.png)|
 ## DESIGNS:
 
-##  DESIGN 1:
+##  DESIGN 1:BY ABDUL
 ![WhatsApp Image 2020-05-18 at 21 28 17](https://user-images.githubusercontent.com/60095899/82336966-d60fd880-9a08-11ea-9713-1628714d3569.jpeg)
 
-## DESIGN 2:
+## DESIGN 2:BY SAINATH
 ![WhatsApp Image 2020-05-18 at 21 28 02](https://user-images.githubusercontent.com/60095899/82336985-dd36e680-9a08-11ea-97b3-89950e4d184e.jpeg)
 
-## DESIGN 3:
-![Design 3](https://user-images.githubusercontent.com/60095899/82337064-f63f9780-9a08-11ea-88d3-d2fd2ca2a933.jpg
+## DESIGN 3:BY  MUZAMMIL
+![Design 3](https://user-images.githubusercontent.com/60095899/82338389-787c8b80-9a0a-11ea-8f19-1de4d000eefe.jpg)
 
-## DESIGN 4:
+## DESIGN 4:BY SURAJ
 ![WhatsApp Image 2020-05-18 at 21 27 51](https://user-images.githubusercontent.com/60095899/82337005-e32cc780-9a08-11ea-970e-09e0f30ed034.jpeg)
