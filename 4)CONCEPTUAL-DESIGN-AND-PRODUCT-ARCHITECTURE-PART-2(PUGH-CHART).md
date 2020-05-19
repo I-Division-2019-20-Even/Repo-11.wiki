@@ -1,9 +1,13 @@
 # FUNCTIONS:
-1)Balancing the disc throwing machine.
-2)Portability.
-3)Angle
-4)Cost.
-5)Use of standard parts.
+**1)Balancing the disc throwing machine.**
+
+**2)Portability.**
+
+**3)Angle**
+
+**4)Cost.**
+
+**5)Use of standard parts.**
 
 |Sl.no  |        Objectives          | Weightage   |
 |-------|----------------------------|-------------|	           
