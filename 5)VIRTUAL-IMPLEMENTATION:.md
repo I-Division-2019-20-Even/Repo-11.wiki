@@ -27,7 +27,7 @@
 
 
 
-# **Flowchart to run stepper motor(LOADING UNIT WITH HOLDING)**:
+# **Flowchart to run stepper motor(LOADING UNIT)**:
 ![Screenshot (22)](https://user-images.githubusercontent.com/60095899/75842315-f78ff980-5df5-11ea-9b49-7d01b07d9a2c.png)
 
 ![](https://user-images.githubusercontent.com/60057098/79322262-3606f100-7f2a-11ea-997c-e50e61f51a1e.jpg)
