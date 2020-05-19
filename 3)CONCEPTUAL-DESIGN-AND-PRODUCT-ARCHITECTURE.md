@@ -7,12 +7,11 @@
   |-----|------------------|
   |01|Disk throwing.|
  |02|Holding the disk.|
-  |03|Rotating the disk.|
-|04|Angle changing capability.|
-  |05|Given signal for thrown disk.|
- |06|Throwing multiple disks at a time.|
-  |07|moving disk to disk placer.|
-  |08|Detecting the particular target to be hit.|
+|03|Angle changing capability.|
+  |04|Given signal for thrown disk.|
+ |05|Throwing single disk at a time.|
+  |06|moving disk to disk placer.|
+
 
 ## 1.2 FUNCTION TREE:
 ![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
