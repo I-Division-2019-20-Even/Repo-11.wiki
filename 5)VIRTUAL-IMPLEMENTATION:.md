@@ -72,7 +72,7 @@ _**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.gi
 |10|	Jumper wire	|	-|Male to Female|	40|	
 |11|	Balancing platform	|Acrylic sheet|	-|	|3|	
 |12|	Support rods	|ALUMINIUM|	8MM|	4|
-
+|13|Pan tilt mechanism| plastic or steel with servo motor|1|
 
 
 ## MATRIX
@@ -91,7 +91,7 @@ _**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.gi
 
 Calculated torque = 3.5280 Kg-cm
 
-Considering Torque = 4.2Kg-cm
+assumed Torque = 4.2Kg-cm
 
 N = (Step angle in deg * Steps per second)/6 = (1.8 * 1)
 = 1.8 rpm
