@@ -73,8 +73,13 @@ _**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.gi
 |11|	Balancing platform	|Acrylic sheet|	-|	|3|	
 |12|	Support rods	|ALUMINIUM|	8MM|	4|
 |13|Pan tilt mechanism| plastic or steel with servo motor|1|
-
-
+|14|	Metal Servo	|-	|55g, 40.7 x 19.7 x 42.9 mm|	1|
+|15|L-clamps|	Stainless steel	|---|-------|
+|16|	U-Clamp|	Stainless steel|	Inner diameter=5.1cm|	1	|
+|17|	2 Channel relay|	-	|2 channel 5V, 10A relay module|	1|		
+|18|	NUTS and Bolts |	steel    |	 -       |		-        |
+|19|	L-clamps	|Stainless steel|----------------|-----------------------|			
+|20| WOODEN PIECE|  Wood|---------------|---------------|
 ## MATRIX
 |Sl.NO|Subsystem Name|3D Model|Circuit|Flow chart|BOM|
 |-----|--------------|--------|-------|----------|---|
