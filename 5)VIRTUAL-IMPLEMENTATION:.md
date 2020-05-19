@@ -8,7 +8,7 @@
 
 ![Screenshot (49)](https://user-images.githubusercontent.com/60041763/75840292-e690b980-5df0-11ea-9ec1-a36bdb788ab0.png)
 
-# PART 3:DISK HOLDING PART WITH STEPPER MOTOR AS LOADING UNIT:
+# PART 3: LOADING UNIT:
 
 ![Screenshot (51)](https://user-images.githubusercontent.com/60041763/75840530-79c9ef00-5df1-11ea-9430-1a12f1511f9f.png)
 
@@ -47,7 +47,7 @@ _**1.LAUNCHING UNIT:**_
 ![Screenshot (538)](https://user-images.githubusercontent.com/60095899/82305658-8c5cc900-99db-11ea-9937-9c605ad4b61e.png)
 _**2.AIMING UNIT:**_
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
-_**3.LOADING UNIT WITH DISK HOLDER:**_![Screenshot (131)](https://user-images.githubusercontent.com/60095899/79715714-15f07c80-82f2-11ea-8c10-000205bc7ca1.png)
+_**3.LOADING UNIT :**_![Screenshot (131)](https://user-images.githubusercontent.com/60095899/79715714-15f07c80-82f2-11ea-8c10-000205bc7ca1.png)
 
 
 # CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
