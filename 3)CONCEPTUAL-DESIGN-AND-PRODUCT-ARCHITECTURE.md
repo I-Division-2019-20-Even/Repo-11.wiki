@@ -17,6 +17,7 @@
 ![WhatsApp Image 2020-05-20 at 11 38 35](https://user-images.githubusercontent.com/60095899/82417910-e6bc5f00-9a99-11ea-9d4b-7a6c28f70605.jpeg)
 
 ## 1.3 FUNCTION CLUSTERING:
+![WhatsApp Image 2020-05-20 at 11 38 35 (1)](https://user-images.githubusercontent.com/60095899/82418107-33079f00-9a9a-11ea-9abb-ce07c0e6dddf.jpeg)
 
 
 ### SUB-FUNCTIONS:
