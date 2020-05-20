@@ -5,12 +5,17 @@
 ## 1.1 Establish Functions..
   |Sl.No|     Functions    |
   |-----|------------------|
-  |01|Disk throwing.|
- |02|Holding the disk.|
+  |01|Throwing  and accelerating the disc.|
+ |02|Holding the disc.|
 |03|Angle changing capability.|
-  |04|Given signal for thrown disk.|
- |05|Throwing single disk at a time.|
-  |06|moving disk to disk placer.|
+  |04|Given signal for thrown disc.|
+ |05|Throwing single disc at a time.|
+  |06|moving disc to disc placer.|
+|07|LED blink after successful launch of a particular time.|
+|08|Detect the presence of disc in disc launcher.|
+|09|Release the disc through exit space.|
+|10|Horizontal and vertical movement of launching pad.|
+
 
 
 ## 1.2 FUNCTION TREE:
