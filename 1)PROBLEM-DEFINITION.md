@@ -48,12 +48,14 @@ Decathlon Hubli is introducing new gaming arena for novice players.It needs auto
   |Sl.No|     Functions    |
   |-----|------------------|
   |01|The angle changing capability.|
-  |02|Balancing the disk throwing machine.|
-  |03|Holding the disk.|
-  |04|Throwing single disc at a time.|
-  |05|loading of discs.|
-  |06|Accelerate the discs.|
-  |07|Variation in angle can be done.|
+  |02|Holding the disk.|
+  |03|Throwing single disc at a time.|
+  |04|loading of discs.|
+  |05|Accelerate the discs.|
+  |06|Variation in angle can be done.|
+  |07|indication of launch of disc and presence of discs is detected by using LED.|
+  |08|horizontal and vertical movement of launching pad.|
+  |09|Setting of desired angle.|
 
 **Problem definition version**:-
       Design a automatic Disc throwing machine and it should be portable and user-friendly.Machine should be less weighted  and budget is upto 4000 Rs.Then disc should be thrown to certain angle using pan tilt mechanism and the disc throwing machine should be made of wood/plastic.
