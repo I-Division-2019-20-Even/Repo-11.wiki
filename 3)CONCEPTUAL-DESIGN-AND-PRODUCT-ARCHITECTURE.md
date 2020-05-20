@@ -50,3 +50,8 @@
 
 ## DESIGN 4:BY SURAJ
 ![WhatsApp Image 2020-05-18 at 21 27 51](https://user-images.githubusercontent.com/60095899/82337005-e32cc780-9a08-11ea-970e-09e0f30ed034.jpeg)
+
+> ## SELECTED DESIGN IS DESIGN NO:2(SAINATH)
+![WhatsApp Image 2020-05-18 at 21 28 02](https://user-images.githubusercontent.com/60095899/82336985-dd36e680-9a08-11ea-97b3-89950e4d184e.jpeg)
+
+
