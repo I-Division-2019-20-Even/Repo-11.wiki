@@ -14,7 +14,11 @@
 
 
 ## 1.2 FUNCTION TREE:
-![IMG_20200203_085249](https://user-images.githubusercontent.com/60041763/73623414-e4f19b80-4662-11ea-93b4-98252ce1109a.jpg)
+![WhatsApp Image 2020-05-20 at 11 38 35](https://user-images.githubusercontent.com/60095899/82417910-e6bc5f00-9a99-11ea-9d4b-7a6c28f70605.jpeg)
+
+## 1.3 FUNCTION CLUSTERING:
+
+
 ### SUB-FUNCTIONS:
 1.Loading the disk in machine.
 
