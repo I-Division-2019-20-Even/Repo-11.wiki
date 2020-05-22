@@ -45,16 +45,14 @@
 # 1) CIRCUIT DIAGRAM:
 _**1.LAUNCHING UNIT:**_
 ![Screenshot (538)](https://user-images.githubusercontent.com/60095899/82305658-8c5cc900-99db-11ea-9937-9c605ad4b61e.png)
+
 _**2.AIMING UNIT:**_
 ![ckt 2](https://user-images.githubusercontent.com/59991948/74926953-c2020e00-53fc-11ea-8573-0f9382898f6b.jpg)
 _**3.LOADING UNIT :**_![Screenshot (131)](https://user-images.githubusercontent.com/60095899/79715714-15f07c80-82f2-11ea-8c10-000205bc7ca1.png)
 
 
 # CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
-![Screenshot (128)](https://user-images.githubusercontent.com/60095899/79695776-5ae6c580-8296-11ea-934f-8d6b9ac436c2.png)
-
-
-
+![WhatsApp Image 2020-05-22 at 13 03 46](https://user-images.githubusercontent.com/60095899/82643324-f28c5a80-9c2c-11ea-86ec-e732465e70ca.jpeg)
 
 
 # 1)BILL OF MATERIALS:
