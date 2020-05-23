@@ -44,7 +44,7 @@
 
 # 1) CIRCUIT DIAGRAM:
 _**1.LAUNCHING UNIT:**_
-![Screenshot (538)](https://user-images.githubusercontent.com/60095899/82305658-8c5cc900-99db-11ea-9937-9c605ad4b61e.png)
+![Screenshot (592)](https://user-images.githubusercontent.com/60095899/82733310-a1fe2580-9d30-11ea-848d-3c507a735cbe.png)
 
 _**2.AIMING UNIT:**_
 ![Screenshot (586)](https://user-images.githubusercontent.com/60095899/82643856-ea80ea80-9c2d-11ea-8ffc-db59195e87f5.png)
