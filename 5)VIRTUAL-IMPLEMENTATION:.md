@@ -52,7 +52,7 @@ _**2.AIMING UNIT:**_
 _**3.LOADING UNIT :**_![Screenshot (131)](https://user-images.githubusercontent.com/60095899/79715714-15f07c80-82f2-11ea-8c10-000205bc7ca1.png)
 
 # CIRCUIT DIAGRAM FOR ENTIRE SYSTEM:
-![Screenshot (587)](https://user-images.githubusercontent.com/60095899/82643907-fff61480-9c2d-11ea-809f-94a14b33bfe8.png)
+![Screenshot (590)](https://user-images.githubusercontent.com/60095899/82733168-b1c93a00-9d2f-11ea-8bca-872f84e97fda.png)
 
 
 # 1)BILL OF MATERIALS:
