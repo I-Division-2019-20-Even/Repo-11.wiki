@@ -29,7 +29,7 @@
 |- Score	    |      -	|          -21     	|               |       -31          |     -13      |
 |Total		    |      -	|          -15          |      0        |        -31         |     -13      |
 
- The best concept selected is design idea 
+ The best concept selected is design idea 2.
 
 # JUSTIFICATION:
 
